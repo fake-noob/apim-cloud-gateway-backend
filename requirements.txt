@@ -1,3 +1,3 @@
 fastapi
 uvicorn[standard]
-pydanticgit add requirements.txt
+pydanticgit add requirements.txt :
