@@ -9,7 +9,6 @@ app = FastAPI(
     title="Cloud Gateway Protected Task API",
     version="1.0.0",
     description="Backend service protected by Azure API Management (Zero-Trust Gateway Verification).",
-    openapi_version="3.0.1",
 )
 
 # Secret shared ONLY between Azure APIM and this backend (set via Render Environment Variable)
